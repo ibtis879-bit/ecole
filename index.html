@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecole Royal - مركز التكوين المهني</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background-color: #fdf6ec;
+      color: #2d2d2d;
+      line-height: 1.8;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background-color: #516C98;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem 3rem;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+    header img {
+      width: 70px;
+      margin-bottom: 0.5rem;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #f2c046;
+      margin: 0.5rem 0;
+    }
+
+    header p {
+      margin: 0.3rem 0;
+      font-size: 1.1rem;
+      color: #f7f7f7;
+    }
+
+    /* ===== CONTENT ===== */
+    .container {
+      padding: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #e1b75b;
+      font-size: 1.2rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p, li {
+      font-size: 0.95rem;
+    }
+
+    ul {
+      padding-right: 1.2rem;
+      margin: 0.5rem 0 1.5rem;
+    }
+
+    li::marker {
+      color: #1e3a5f;
+    }
+
+    /* ===== SECTIONS ===== */
+    .section {
+      margin-bottom: 2rem;
+    }
+
+    /* ===== TRAINING CARDS ===== */
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+    .card p {
+      padding: 0.8rem;
+      margin: 0;
+      font-size: 0.95rem;
+      color: #1e3a5f;
+      font-weight: 600;
+    }
+
+    .duration {
+      color: #e1b75b;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+footer {
+  background: #1b3555;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+  font-family: 'Cairo', sans-serif;
+}
+
+footer p {
+  margin: 10px 0;
+}
+
+footer .social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* الدوائر */
+footer .social a {
+  width: 60px;
+  height: 60px;
+  background: #d4af37; /* ذهبي */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  touch-action: manipulation;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* تأثير hover واللمس */
+footer .social a:hover,
+footer .social a:active {
+  transform: scale(1.15) rotate(3deg);
+  background: #f2c94c;
+  box-shadow: 0 0 15px rgba(242, 201, 76, 0.8);
+  animation: shake 0.3s ease;
+}
+
+/* حركة اهتزاز خفيفة */
+@keyframes shake {
+  0% { transform: scale(1.1) rotate(0deg); }
+  25% { transform: scale(1.12) rotate(-3deg); }
+  50% { transform: scale(1.15) rotate(3deg); }
+  75% { transform: scale(1.12) rotate(-2deg); }
+  100% { transform: scale(1.1) rotate(0deg); }
+}
+
+/* صور الأيقونات */
+footer .social img {
+  width: 30px;
+  height: 30px;
+}
+
+/* رقم الهاتف */
+footer .phone {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.6rem; }
+      header p { font-size: 1rem; }
+      h2 { font-size: 1.1rem; }
+      p, li { font-size: 0.9rem; }
+      .card {
+    animation: floatCard 3s ease-in-out infinite;
+  }
+
+  @keyframes floatCard {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+  }
+}
+    
+  </style>
+  <!-- أيقونات -->
+  <script src="https://kit.fontawesome.com/a2d9d5c2c3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="ecole_royal-removebg-preview.png" alt="Logo">
+    <h1>ECOLE ROYAL</h1>
+    <p>أول مركز تكوين مهني خاص في ولاية تيبازة</p>
+    <p>معتمد من طرف الدولة</p>
+  </header>
+
+  <div class="container">
+
+    <!-- ABOUT -->
+    <section class="section">
+      <h2>اعتماد مؤسسة Royal Ecole للتكوين المهني</h2>
+      <ul>
+        <li>اسم المؤسسة: <strong>Royal Ecole</strong></li>
+        <li>الاسم الكامل :  <strong>المؤسسة الخاصة للتكوين المهني Royal Ecole</strong></li>
+        <li>الوضع : <strong>14/23</strong> مؤسسة خاصّة ذات طابع مهني - تحت رقابة وإشراف وزارة التكوين والتعليم المهنيين</li>
+        <li>التاريخ الاعتماد :  <strong>06 ماي 2025 </strong></li>
+        <li>الإعتماد والتراخيص : <strong>قرار رقم 20 المؤرخ في 06 ماي 2025 يتضمن منح اعتماد موسسة الخاصة
+        للتكوين المهني  المرسوم التنفيذي رقم 162- 18 المؤرخ في 14 يونيو سنة 2018 
+        المعدل والمتمم في 04 نوفمبر 2018 المذكورين أعلاه</strong></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>التخصصات المتاحة في مؤسسة Royal Ecole</h2>
+      <ul>
+        <li>التجميل Esthétique</li>
+        <li>الماكياج Maquillage</li>
+        <li>حلاقة الرجال Coiffure homme</li>
+        <li>مانيكير وباديكير Manucure et pédicure</li>
+        <li>حلاقة النساء Coiffure femme</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>التخصصات المطلوبة في مؤسسة Royal Ecole</h2>
+      <ul>
+        <li>مربية الأطفال الصغار Education de jeunes enfants</li>
+        <li>الخياطة Couture</li>
+        <li>تقنيات الإشهار Techniques de Publicité</li>
+        <li>التجارة الدولية Commerce international</li>
+        <li>تسيير المخازن Gestion des stocks</li>
+        <li>أمين مكتب Secrétaire bureautique</li>
+        <li>تسيير الموارد البشرية Gestion des Ressources Humaines</li>
+        <li>التسويق Marketing</li>
+      </ul>
+    </section> <br>
+    <!-- DEGREE TRAINING -->
+    <section class="section">
+      <h2>التكوين المتوج بشهادة تأهيل أولى</h2>
+      <div class="cards">
+        <a href=""><div class="card">
+          <img src="téléchargement (1).jpg" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="Fini le balayage, cette coloration “ringarde” revient à la mode ce printemps-été 2025.jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="Health & Wellness.jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+      </div>
+    </section><br>
+    <!-- CUSTOM TRAINING -->
+    <section class="section">
+      <h2>التكوين التأهيلي حسب الطلب</h2>
+      <div class="cards">
+        <a href=""><div class="card">
+          <img src="I Use This K-Beauty Peel for Smooth, Poreless Skin—and It’s _Never_ This Cheap.jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="téléchargement (5).jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="téléchargement (9).jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="https___unsplash_com_fr_photos_un-homme-coupe-les-cheveux-dun-autre-homme-avec-une-paire-de-ciseaux-tgPrIYnW3g4_utm_source=unsplash&utm_campaign=unsplash-ios&utm_medium=referral&utm_content=view-photo-on-unsplash.jpg" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="7189651a-4374-41fd-ab09-f83ba5e53011.jfif" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+        <a href=""><div class="card">
+          <img src="téléchargement.jpg" alt="">
+          <p>للتسجيل والمزيد من المعلومات</p>
+        </div></a>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>جميع الحقوق محفوظة © 2025 Ecole Royal</p>
+
+  <div class="social">
+    <a href="https://www.tiktok.com/@ecolroyal?_t=ZS-90cz9gVb3iC&_r=1">
+      <img src="tiktok.png" alt="TikTok">
+    </a>
+    <a href="https://www.instagram.com/ecole_royal_?igsh=dzZ6czFxd2dlN3l1">
+      <img src="insta.png" alt="Instagram">
+    </a>
+    <a href="http://facebook.com/profile.php?id=61569529531040&locale=fr_FR">
+      <img src="fb.png" alt="Facebook">
+    </a>
+     <a href="https://maps.app.goo.gl/vWx3rAbcB2Xf9K4z7?g_st=ic" >
+      <img src="loca.png" alt="Google Maps">
+    </a>
+  </div>
+
+  <p class="phone">📞 رقم الهاتف: <strong>0770205097 | 0559553727</strong></p>
+</footer>
+
+
+</body>
+</html>
